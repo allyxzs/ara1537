@@ -1,0 +1,39 @@
+{
+  "referenceDate": "2026-12-18",
+  "incidentDate": "2026-11-28",
+  "filingWindowDays": 30,
+  "claimed": 18400,
+  "approved": 12900,
+  "evidence": [
+    {
+      "label": "Police / incident report",
+      "required": true,
+      "done": true
+    },
+    {
+      "label": "Photos of the damage",
+      "required": true,
+      "done": true
+    },
+    {
+      "label": "Repair estimates (2)",
+      "required": true,
+      "done": false
+    },
+    {
+      "label": "Medical receipts",
+      "required": true,
+      "done": false
+    },
+    {
+      "label": "Witness contacts",
+      "required": false,
+      "done": true
+    },
+    {
+      "label": "Tow invoice",
+      "required": false,
+      "done": false
+    }
+  ]
+}
